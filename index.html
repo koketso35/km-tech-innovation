@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KM Tech Innovation — complete IT, security and digital solutions in Burgersfort, Limpopo. CCTV, networking, development, repair and support. We Innovate. We Build. We Transform.">
+  <meta name="theme-color" content="#08090b">
+  <title>KM Tech Innovation | We Innovate. We Build. We Transform.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-dot" aria-hidden="true"></div><div class="cursor-ring" aria-hidden="true"></div>
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-logo-wrap">
+      <img class="loader-logo" src="logo.png" alt="KM Tech Innovation logo">
+    </div>
+    <div class="loader-brand">KM TECH INNOVATION</div>
+    <div class="loader-sub">(PTY) LTD</div>
+    <span class="loader-line"><i></i></span>
+    <small>COMPLETE IT, SECURITY &amp; DIGITAL SOLUTIONS</small>
+  </div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="site-header" id="header">
+    <a class="brand" href="#home" aria-label="KM Tech Innovation home">
+      <span class="brand-mark brand-mark-logo"><img src="logo.png" alt="KM Tech Innovation logo"></span>
+      <span class="brand-name">KM TECH <b>INNOVATION</b><small>(PTY) LTD</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#home" class="nav-link nav-home active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#gallery" class="nav-link nav-work" data-view="gallery">Our work</a>
+      <a href="#work" class="nav-link nav-approach" data-view="work">Our approach</a>
+      <a href="#contact" class="nav-link nav-cta">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-photo-wrap" aria-hidden="true">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=85" alt="">
+        <div class="hero-photo-shade"></div>
+      </div>
+<div class="hero-content">
+        <div class="hero-kicker"><span>INDEPENDENT DIGITAL THINKING</span><span>BURGERSFORT · LIMPOPO · WORKING EVERYWHERE</span></div>
+        <div class="eyebrow"><span class="pulse-dot"></span> TECHNOLOGY THAT MOVES YOU FORWARD</div>
+        <h1 class="hero-title"><span>We</span> <span class="title-outline">Innovate.</span><br><span>We Build.</span><br><span class="gradient-text">We Transform.</span></h1>
+        <div class="hero-actions">
+          <a class="button button-ghost" href="#about">Discover more</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section section-pad" id="about">
+      <div class="about-prose">
+        <h2 class="reveal">About us</h2>
+        <div class="about-row reveal" style="--c:#075985"><h3>Who we are</h3><p>KM Tech Innovation is a technology company based in Burgersfort, Limpopo. We bring IT, security and digital services together, so homes and businesses have one team to call when technology needs to be installed, built or fixed.</p></div>
+        <div class="about-more" id="aboutMore">
+        <div class="about-row reveal" style="--c:#92400e"><h3>What we do</h3><p>Our work covers CCTV and access control, Wi-Fi and networking, websites, systems and apps, graphic design, computer repair, cloud backup, cybersecurity and everyday IT support. Whether you need one camera checked or a full office set up, we shape the solution around you.</p></div>
+        <div class="about-row reveal" style="--c:#5b21b6"><h3>How we think</h3><p>We believe good technology solves real problems. That is why we listen first, explain things in plain language and recommend what fits your goals, not simply what looks impressive.</p></div>
+        <div class="about-row reveal" style="--c:#065f46"><h3>Where we are going</h3><p>We are curious and keep learning as technology changes. Our aim is to help people and businesses in our community and beyond work smarter, stay protected and keep growing.</p></div>
+        </div>
+        <button type="button" class="about-readmore" id="aboutReadMore" aria-expanded="false" aria-controls="aboutMore">Read more</button>
+      </div>
+    </section>
+
+    <section class="services section section-pad" id="services">
+      <div class="svc-ambient" aria-hidden="true">
+        <span class="svc-orb svc-orb-a"></span>
+        <span class="svc-orb svc-orb-b"></span>
+        <span class="svc-gridlines"></span>
+      </div>
+
+      <div class="section-heading reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> WHAT WE DO / 02</div>
+        <h2>Eight ways we<br><span class="gradient-text">power your world.</span></h2>
+        <p class="section-intro">Security. Connectivity. Software. Support. Practical technology built for homes and businesses in Burgersfort and beyond.</p>
+      </div>
+
+      <div class="svc-rail reveal" role="tablist" aria-label="Filter services">
+        <button type="button" class="svc-rail-btn is-active" data-filter="all">All</button>
+        <button type="button" class="svc-rail-btn" data-filter="security">Security</button>
+        <button type="button" class="svc-rail-btn" data-filter="networking">Networking</button>
+        <button type="button" class="svc-rail-btn" data-filter="digital">Digital</button>
+        <button type="button" class="svc-rail-btn" data-filter="support">Support</button>
+      </div>
+
+      <div class="svc-arrows"><button type="button" data-dir="-1" aria-label="Previous services">←</button><button type="button" data-dir="1" aria-label="Next services">→</button></div>
+      <div class="svc-mosaic">
+        <!-- HERO: CCTV -->
+        <article class="svc-tile svc-hero" data-cat="security">
+          <div class="svc-media">
+            <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1400&q=85" alt="CCTV surveillance systems" loading="lazy">
+            <div class="svc-media-shade"></div>
+            <span class="svc-num">01</span>
+            <span class="svc-live"><i></i> ACTIVE PROTECTION</span>
+          </div>
+          <div class="svc-content">
+            <span class="svc-chip">Security systems</span>
+            <h3>CCTV Installation<br>&amp; Surveillance</h3>
+            <p>Crystal-clear monitoring for homes and businesses — coverage that works when it matters.</p>
+            <ul class="svc-points">
+              <li>Indoor &amp; outdoor cameras</li>
+              <li>Remote viewing</li>
+              <li>Night vision setups</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- ACCESS -->
+        <article class="svc-tile svc-tall" data-cat="security">
+          <div class="svc-media">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=85" alt="Access control and biometrics" loading="lazy">
+            <div class="svc-media-shade"></div>
+            <span class="svc-num">02</span>
+          </div>
+          <div class="svc-content">
+            <span class="svc-chip">Entry &amp; alarms</span>
+            <h3>Access Control, Biometrics &amp; Alarms</h3>
+            <p>Who gets in — and who doesn’t. Biometric locks, keypads and alarm systems tailored to your space.</p>
+          </div>
+        </article>
+
+        <!-- NETWORKING -->
+        <article class="svc-tile" data-cat="networking">
+          <div class="svc-media">
+            <img src="https://images.unsplash.com/photo-1544197150-b99a580b7e33?auto=format&fit=crop&w=900&q=85" alt="Networking and Wi-Fi setup" loading="lazy">
+            <div class="svc-media-shade"></div>
+            <span class="svc-num">03</span>
+          </div>
+          <div class="svc-content">
+            <span class="svc-chip">Networks &amp; labs</span>
+            <h3>Wi-Fi, Networking &amp; IT Lab Setups</h3>
+            <p>Stable wireless, structured cabling and full IT lab environments for work or learning.</p>
+          </div>
+        </article>
+
+        <!-- DEVELOPMENT - accent tile -->
+        <article class="svc-tile svc-accent" data-cat="digital">
+          <span class="svc-num">04</span>
+          <span class="svc-chip">Software &amp; web</span>
+          <h3>Web, System &amp; App Development</h3>
+          <p>Sites, systems and apps shaped around how you actually work and grow.</p>
+          <div class="svc-accent-art" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+        </article>
+
+        <!-- DESIGN -->
+        <article class="svc-tile" data-cat="digital">
+          <div class="svc-media">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&q=85" alt="Graphic design work" loading="lazy">
+            <div class="svc-media-shade"></div>
+            <span class="svc-num">05</span>
+          </div>
+          <div class="svc-content">
+            <span class="svc-chip">Brand &amp; updates</span>
+            <h3>Graphic Design &amp; Software Updates</h3>
+            <p>Visual identity plus the updates that keep your software current and clean.</p>
+          </div>
+        </article>
+
+        <!-- REPAIR -->
+        <article class="svc-tile" data-cat="support">
+          <div class="svc-media">
+            <img src="https://images.unsplash.com/photo-1588508065123-66d6545f6c2b?auto=format&fit=crop&w=900&q=85" alt="Computer repair diagnostics" loading="lazy">
+            <div class="svc-media-shade"></div>
+            <span class="svc-num">06</span>
+          </div>
+          <div class="svc-content">
+            <span class="svc-chip">Hardware care</span>
+            <h3>Computer Repair &amp; Diagnostics</h3>
+            <p>Fast fault-finding and repair so laptops and desktops stay in the fight.</p>
+          </div>
+        </article>
+
+        <!-- CLOUD / CYBER - wide -->
+        <article class="svc-tile svc-wide" data-cat="security">
+          <div class="svc-media">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85" alt="Cybersecurity and cloud backup" loading="lazy">
+            <div class="svc-media-shade"></div>
+            <span class="svc-num">07</span>
+          </div>
+          <div class="svc-content">
+            <span class="svc-chip">Data &amp; security</span>
+            <h3>Cloud Backup, Recovery &amp; Cybersecurity</h3>
+            <p>Backups you can trust, recovery when you need it, and practical protection against threats.</p>
+          </div>
+        </article>
+
+        <!-- SUPPORT -->
+        <article class="svc-tile svc-support" data-cat="support">
+          <div class="svc-media">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="IT support and helpdesk" loading="lazy">
+            <div class="svc-media-shade"></div>
+            <span class="svc-num">08</span>
+          </div>
+          <div class="svc-content">
+            <span class="svc-chip">Ongoing help</span>
+            <h3>IT Support, Helpdesk &amp; Hardware Supply</h3>
+            <p>Helpdesk, supply and support that keeps homes, offices and teams moving.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery section section-pad" id="gallery">
+      <button type="button" class="view-back" data-back>← Back</button>
+      <div class="section-heading reveal"><h2>Our work<br>on site.</h2></div>
+      <button type="button" class="button button-primary work-toggle" id="workToggle" aria-expanded="false" aria-controls="workGrid">View our work</button>
+      <div class="work-grid" id="workGrid" hidden>
+        <figure class="work-shot reveal"><img src="photos/work-01.jpg" alt="Server rack cabling: Network maintenance on a live rack" loading="lazy" width="750" height="1000"><figcaption><b>Server rack cabling</b><span>Network maintenance on a live rack</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-02.jpg" alt="On-site diagnostics: Checking systems with a laptop" loading="lazy" width="750" height="1000"><figcaption><b>On-site diagnostics</b><span>Checking systems with a laptop</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-03.jpg" alt="Rack maintenance: Tracing and tidying connections" loading="lazy" width="750" height="1000"><figcaption><b>Rack maintenance</b><span>Tracing and tidying connections</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-04.jpg" alt="Control room monitoring: Live camera views on one screen" loading="lazy" width="1000" height="699"><figcaption><b>Control room monitoring</b><span>Live camera views on one screen</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-05.jpg" alt="Multi-camera CCTV: Coverage across many entry points" loading="lazy" width="1000" height="563"><figcaption><b>Multi-camera CCTV</b><span>Coverage across many entry points</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-06.jpg" alt="Dome camera: Outdoor surveillance over an open site" loading="lazy" width="750" height="1000"><figcaption><b>Dome camera</b><span>Outdoor surveillance over an open site</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-07.jpg" alt="Solar-powered mast: Cameras and speakers on a tower" loading="lazy" width="750" height="1000"><figcaption><b>Solar-powered mast</b><span>Cameras and speakers on a tower</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-08.jpg" alt="Tower installation: Solar panels powering remote equipment" loading="lazy" width="750" height="1000"><figcaption><b>Tower installation</b><span>Solar panels powering remote equipment</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-09.jpg" alt="Communication mast: Equipment mounted at height" loading="lazy" width="750" height="1000"><figcaption><b>Communication mast</b><span>Equipment mounted at height</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-10.jpg" alt="Safety first: Harness and protective gear for height work" loading="lazy" width="1000" height="824"><figcaption><b>Safety first</b><span>Harness and protective gear for height work</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-11.jpg" alt="Camera and loudhailer: Pole-mounted site security" loading="lazy" width="750" height="1000"><figcaption><b>Camera and loudhailer</b><span>Pole-mounted site security</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-12.jpg" alt="Camera servicing: Inside a dome camera" loading="lazy" width="750" height="1000"><figcaption><b>Camera servicing</b><span>Inside a dome camera</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-13.jpg" alt="Lens and light check: Camera repair up close" loading="lazy" width="750" height="1000"><figcaption><b>Lens and light check</b><span>Camera repair up close</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-14.jpg" alt="Board-level repair: Diagnosing camera electronics" loading="lazy" width="750" height="1000"><figcaption><b>Board-level repair</b><span>Diagnosing camera electronics</span></figcaption></figure>
+        <figure class="work-shot reveal"><img src="photos/work-15.jpg" alt="Fibre media converter: Linking fibre to the network" loading="lazy" width="750" height="1000"><figcaption><b>Fibre media converter</b><span>Linking fibre to the network</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="statement-band">
+      <div class="statement-glow"></div>
+      <div class="statement-inner reveal"><span class="eyebrow">THE KM APPROACH</span><h2>Big ideas deserve<br><span class="gradient-text">better technology.</span></h2><p>We listen first, think creatively and build with your goals in mind.</p></div>
+      <div class="band-index">KM / 2026</div>
+    </section>
+
+    <section class="process section section-pad" id="work">
+      <button type="button" class="view-back" data-back>← Back</button>
+      <div class="section-heading reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> HOW WE WORK / 03</div>
+        <h2>From first thought<br>to <span class="gradient-text">what's next.</span></h2>
+      </div>
+      <div class="process-list">
+        <div class="process-item reveal"><span class="process-number">01</span><div><h3>Discover</h3><p>We learn about your goals, your audience and the challenge you're trying to solve.</p></div><span class="process-symbol">⌕</span></div>
+        <div class="process-item reveal"><span class="process-number">02</span><div><h3>Plan & design</h3><p>We shape the right approach and map out a clear, considered solution.</p></div><span class="process-symbol">✳</span></div>
+        <div class="process-item reveal"><span class="process-number">03</span><div><h3>Build & test</h3><p>We develop, review and refine the solution with usability and quality in mind.</p></div><span class="process-symbol">⌘</span></div>
+        <div class="process-item reveal"><span class="process-number">04</span><div><h3>Launch & support</h3><p>We help put the solution into action and discuss the next steps for improvement.</p></div><span class="process-symbol">↗</span></div>
+      </div>
+    </section>
+
+    <section class="faq section section-pad">
+      <div class="faq-heading reveal"><div class="eyebrow"><span class="eyebrow-line"></span> GOOD TO KNOW / 04</div><h2>Questions?<br><span class="gradient-text">We've got you.</span></h2></div>
+      <div class="faq-list reveal">
+        <details><summary>What type of clients do you work with?<span>+</span></summary><p>We welcome enquiries from individuals, entrepreneurs, startups, small businesses and established organisations looking for technology support or digital solutions.</p></details>
+        <details><summary>Can you build a website or application from scratch?<span>+</span></summary><p>Yes. Tell us about your idea, key requirements and goals. We can discuss the most suitable approach for your project.</p></details>
+        <details><summary>Do you offer ongoing support?<span>+</span></summary><p>Support and maintenance can be discussed as part of your project requirements and agreed scope.</p></details>
+        <details><summary>How do I get a quote?<span>+</span></summary><p>Send us a message using the contact form. Include as much detail as you can about the service or project, and we can follow up to discuss it.</p></details>
+      </div>
+    </section>
+
+    <section class="contact section section-pad" id="contact">
+      <div class="contact-layout">
+        <div class="contact-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span> LET'S CREATE / 05</div>
+          <h2>Have an idea?<br><span class="gradient-text">Let's build it.</span></h2>
+          <p>Tell us what you're thinking. Whether you need CCTV, networking, development or full IT support — we'd love to hear from you.</p>
+          <div class="contact-details">
+            <a class="contact-detail" href="tel:+27646646912"><span class="detail-icon">☎</span><div><b>064 664 6912</b><small>Call or WhatsApp</small></div></a>
+            <a class="contact-detail cd-extra" href="mailto:kmtechinnovation2026@gmail.com"><span class="detail-icon">✉</span><div><b>kmtechinnovation2026@gmail.com</b><small>Email us anytime</small></div></a>
+            <div class="contact-detail cd-extra"><span class="detail-icon">⌖</span><div><b>Burgersfort, Limpopo</b><small>Serving homes &amp; businesses</small></div></div>
+          </div>
+          <div class="contact-brand">KM TECH INNOVATION <span>— COMPLETE IT, SECURITY &amp; DIGITAL SOLUTIONS</span></div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-heading"><span>PROJECT ENQUIRY</span><span>KM / 005</span></div>
+          <div class="form-row"><label>Full name<input type="text" name="name" placeholder="Your name" required></label><label>Email address<input type="email" name="email" placeholder="you@example.com" required></label></div>
+          <label>What can we help you with?
+            <select name="service" required>
+              <option value="">Choose a service</option>
+              <option>CCTV Installation &amp; Surveillance</option>
+              <option>Access Control, Biometrics &amp; Alarms</option>
+              <option>Wi-Fi, Networking &amp; IT Lab Setups</option>
+              <option>Web, System &amp; App Development</option>
+              <option>Graphic Design &amp; Software Updates</option>
+              <option>Computer Repair &amp; Diagnostics</option>
+              <option>Cloud Backup, Recovery &amp; Cybersecurity</option>
+              <option>IT Support, Helpdesk &amp; Hardware Supply</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Tell us about your project<textarea name="message" rows="4" placeholder="A little about your idea, goals or challenge..." required></textarea></label>
+          <button class="button button-primary submit-button" type="submit">Prepare email enquiry <span>↗</span></button>
+          <p class="form-note">This form opens your email app with the enquiry ready to send to KM Tech Innovation.</p>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <a class="wa-float" href="https://wa.me/27646646912?text=Hi%20KM%20Tech%20Innovation%2C%20I%27d%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">WhatsApp us</a>
+
+  <footer class="footer">
+
+    <div class="trust-strip">
+      <span class="trust-item" style="--c:#38bdf8"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>Smarter systems</span>
+      <span class="trust-item" style="--c:#f59e0b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 16.8 6.4 20l1.3-6.2L3 9.500l6.300-.700z"/></svg>Better experiences</span>
+      <span class="trust-item" style="--c:#a78bfa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.700c.7.600 1 1.400 1 2.300h6c0-.900.3-1.700 1-2.300A7 7 0 0 0 12 2z"/></svg>Meaningful innovation</span>
+      <span class="trust-item" style="--c:#34d399"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg>Technology for all</span>
+    </div>
+    <div class="footer-top"><a class="brand" href="#home"><span class="brand-mark brand-mark-logo"><img src="logo.png" alt="KM Tech Innovation logo"></span><span class="brand-name">KM TECH <b>INNOVATION</b><small>(PTY) LTD</small></span></a><p>We Innovate. We Build. We Transform.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div>
+    <div class="mf">
+      <nav class="mf-links" aria-label="Footer navigation">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our approach</a><a href="#gallery">Our work</a><a href="#contact">Contact</a>
+        <button type="button" class="mf-faq-btn" id="mfFaqBtn" aria-expanded="false" aria-controls="mfFaq">FAQ <i>+</i></button>
+      </nav>
+      <div class="mf-faq" id="mfFaq">
+        <details><summary>What type of clients do you work with?<span>+</span></summary><p>We welcome enquiries from individuals, entrepreneurs, startups, small businesses and established organisations looking for technology support or digital solutions.</p></details>
+        <details><summary>Can you build a website or application from scratch?<span>+</span></summary><p>Yes. Tell us about your idea, key requirements and goals. We can discuss the most suitable approach for your project.</p></details>
+        <details><summary>Do you offer ongoing support?<span>+</span></summary><p>Support and maintenance can be discussed as part of your project requirements and agreed scope.</p></details>
+        <details><summary>How do I get a quote?<span>+</span></summary><p>Send us a message using the contact form. Include as much detail as you can about the service or project, and we can follow up to discuss it.</p></details>
+      </div>
+      <div class="mf-contact">
+        <a href="mailto:kmtechinnovation2026@gmail.com"><span>✉</span>kmtechinnovation2026@gmail.com</a>
+        <div><span>⌖</span>Burgersfort, Limpopo</div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> KM Tech Innovation (Pty) Ltd. All rights reserved.</span><span>BUILT FOR WHAT'S NEXT.</span></div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+  (() => {
+    const btn = document.getElementById('workToggle'), grid = document.getElementById('workGrid');
+    const show = open => {
+      grid.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? 'Hide our work' : 'View our work';
+      window.ScrollTrigger?.refresh();
+    };
+    btn.addEventListener('click', () => show(grid.hidden));
+    const row = document.querySelector('.svc-mosaic');
+    document.querySelectorAll('.svc-arrows button').forEach(b => b.addEventListener('click', () =>
+      row.scrollBy({ left: b.dataset.dir * Math.min(360, row.clientWidth), behavior: 'smooth' })));
+  })();
+  </script>
+</body>
+</html>
