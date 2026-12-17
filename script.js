@@ -141,14 +141,22 @@
   // Contact form creates a ready-to-send email; configure the company inbox before launch.
   const COMPANY_EMAIL = 'kmtechinnovation2026@gmail.com';
   const contactForm = $('#contactForm'), formStatus = $('#formStatus');
-  contactForm?.addEventListener('submit', event => {
+  contactForm?.addEventListener('submit', async event => {
     event.preventDefault(); if (!contactForm.reportValidity()) return;
-    const data = new FormData(contactForm);
-    const subject = encodeURIComponent(`Website enquiry: ${data.get('service')}`);
-    const body = encodeURIComponent(`Name: ${data.get('name')}\nEmail: ${data.get('email')}\nService: ${data.get('service')}\n\nProject details:\n${data.get('message')}`);
-    if (COMPANY_EMAIL === 'YOUR-EMAIL@example.com') { formStatus.textContent='Before publishing, replace YOUR-EMAIL@example.com in script.js with your business email address.'; return; }
-    location.href=`mailto:${COMPANY_EMAIL}?subject=${subject}&body=${body}`;
-    formStatus.textContent='Your email app should open with your enquiry prepared.';
+    const data = new FormData(contactForm), btn = contactForm.querySelector('.submit-button');
+    const label = btn.innerHTML; btn.disabled = true; btn.textContent = 'Sending…'; formStatus.textContent = '';
+    const payload = {
+      name: data.get('name'), email: data.get('email'), service: data.get('service'), message: data.get('message'),
+      _subject: `Website enquiry: ${data.get('service')} (from ${data.get('name')})`, _template: 'table', _captcha: 'false', _honey: data.get('_honey') || ''
+    };
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${COMPANY_EMAIL}`, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(payload) });
+      const out = await res.json().catch(() => ({}));
+      if (!res.ok || out.success === 'false' || out.success === false) throw new Error(out.message || 'failed');
+      contactForm.reset(); formStatus.textContent = 'Thank you! Your enquiry has been sent. We will get back to you soon.';
+    } catch (err) {
+      formStatus.innerHTML = `Sorry, we couldn't send that right now. Please try again or email us at <a href="mailto:${COMPANY_EMAIL}" style="text-decoration:underline">${COMPANY_EMAIL}</a>.`;
+    } finally { btn.disabled = false; btn.innerHTML = label; }
   });
 
   // Services mosaic: staggered scroll entrance + animated filter
@@ -319,7 +327,7 @@
     if (e.target.closest('[data-back]')) { setView(''); return; }
     const a = e.target.closest('a[href^="#"]'); if (!a || a.hash.length < 2) return;
     const id = a.hash.slice(1), inView = !!document.body.dataset.view;
-    if (id === 'gallery' || id === 'work') { e.preventDefault(); closeMenu(); setView(id); return; }
+    if (id === 'gallery' || id === 'work' || id === 'faq') { e.preventDefault(); closeMenu(); setView(id); return; }
     if (inView) {
       e.preventDefault(); closeMenu(); setView('');
       requestAnimationFrame(() => { const t = document.getElementById(id); if (t) jump(id === 'home' ? 0 : t.offsetTop - 60); });
@@ -329,14 +337,8 @@
   if (mq.matches && (location.hash === '#gallery' || location.hash === '#work')) setView(location.hash.slice(1));
 })();
 
-// Mobile footer: FAQ opens inside the footer; menu highlight follows the page.
+// Mobile: menu highlight follows the page.
 (() => {
-  const btn = document.getElementById('mfFaqBtn'), panel = document.getElementById('mfFaq');
-  btn?.addEventListener('click', () => {
-    const open = panel.classList.toggle('open');
-    btn.setAttribute('aria-expanded', String(open)); btn.classList.toggle('open', open);
-    if (open) setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 60);
-  });
   const mq = matchMedia('(max-width:720px)');
   const links = [...document.querySelectorAll('#nav .nav-link[href^="#"]')];
   addEventListener('scroll', () => {
@@ -345,4 +347,5 @@
     ['about', 'services', 'contact'].forEach(id => { const e = document.getElementById(id); if (e && e.getBoundingClientRect().top < innerHeight * .45) cur = id; });
     links.forEach(l => l.classList.toggle('active', l.hash === '#' + cur));
   }, { passive: true });
+  dispatchEvent(new Event('scroll'));
 })();
