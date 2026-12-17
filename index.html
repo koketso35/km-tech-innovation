@@ -36,6 +36,7 @@
       <a href="#services" class="nav-link">Services</a>
       <a href="#gallery" class="nav-link nav-work" data-view="gallery">Our work</a>
       <a href="#work" class="nav-link nav-approach" data-view="work">Our approach</a>
+      <a href="#faq" class="nav-link nav-faq" data-view="faq">FAQ</a>
       <a href="#contact" class="nav-link nav-cta">Let's talk <span>↗</span></a>
     </nav>
   </header>
@@ -53,7 +54,7 @@
         <div class="eyebrow"><span class="pulse-dot"></span> TECHNOLOGY THAT MOVES YOU FORWARD</div>
         <h1 class="hero-title"><span>We</span> <span class="title-outline">Innovate.</span><br><span>We Build.</span><br><span class="gradient-text">We Transform.</span></h1>
         <div class="hero-actions">
-          <a class="button button-ghost" href="#about">Discover more</a>
+          <a class="button button-ghost" href="#services">Discover more</a>
         </div>
       </div>
     </section>
@@ -254,7 +255,8 @@
       </div>
     </section>
 
-    <section class="faq section section-pad">
+    <section class="faq section section-pad" id="faq">
+      <button type="button" class="view-back" data-back>← Back</button>
       <div class="faq-heading reveal"><div class="eyebrow"><span class="eyebrow-line"></span> GOOD TO KNOW / 04</div><h2>Questions?<br><span class="gradient-text">We've got you.</span></h2></div>
       <div class="faq-list reveal">
         <details><summary>What type of clients do you work with?<span>+</span></summary><p>We welcome enquiries from individuals, entrepreneurs, startups, small businesses and established organisations looking for technology support or digital solutions.</p></details>
@@ -277,7 +279,8 @@
           </div>
           <div class="contact-brand">KM TECH INNOVATION <span>— COMPLETE IT, SECURITY &amp; DIGITAL SOLUTIONS</span></div>
         </div>
-        <form class="contact-form reveal" id="contactForm">
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
           <div class="form-heading"><span>PROJECT ENQUIRY</span><span>KM / 005</span></div>
           <div class="form-row"><label>Full name<input type="text" name="name" placeholder="Your name" required></label><label>Email address<input type="email" name="email" placeholder="you@example.com" required></label></div>
           <label>What can we help you with?
@@ -295,8 +298,8 @@
             </select>
           </label>
           <label>Tell us about your project<textarea name="message" rows="4" placeholder="A little about your idea, goals or challenge..." required></textarea></label>
-          <button class="button button-primary submit-button" type="submit">Prepare email enquiry <span>↗</span></button>
-          <p class="form-note">This form opens your email app with the enquiry ready to send to KM Tech Innovation.</p>
+          <button class="button button-primary submit-button" type="submit">Send enquiry <span>↗</span></button>
+          <p class="form-note">Your enquiry is sent straight to KM Tech Innovation.</p>
           <p class="form-status" id="formStatus" role="status"></p>
         </form>
       </div>
@@ -314,17 +317,8 @@
     </div>
     <div class="footer-top"><a class="brand" href="#home"><span class="brand-mark brand-mark-logo"><img src="logo.png" alt="KM Tech Innovation logo"></span><span class="brand-name">KM TECH <b>INNOVATION</b><small>(PTY) LTD</small></span></a><p>We Innovate. We Build. We Transform.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div>
     <div class="mf">
-      <nav class="mf-links" aria-label="Footer navigation">
-        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our approach</a><a href="#gallery">Our work</a><a href="#contact">Contact</a>
-        <button type="button" class="mf-faq-btn" id="mfFaqBtn" aria-expanded="false" aria-controls="mfFaq">FAQ <i>+</i></button>
-      </nav>
-      <div class="mf-faq" id="mfFaq">
-        <details><summary>What type of clients do you work with?<span>+</span></summary><p>We welcome enquiries from individuals, entrepreneurs, startups, small businesses and established organisations looking for technology support or digital solutions.</p></details>
-        <details><summary>Can you build a website or application from scratch?<span>+</span></summary><p>Yes. Tell us about your idea, key requirements and goals. We can discuss the most suitable approach for your project.</p></details>
-        <details><summary>Do you offer ongoing support?<span>+</span></summary><p>Support and maintenance can be discussed as part of your project requirements and agreed scope.</p></details>
-        <details><summary>How do I get a quote?<span>+</span></summary><p>Send us a message using the contact form. Include as much detail as you can about the service or project, and we can follow up to discuss it.</p></details>
-      </div>
       <div class="mf-contact">
+        <a href="tel:+27646646912"><span>☎</span>064 664 6912</a>
         <a href="mailto:kmtechinnovation2026@gmail.com"><span>✉</span>kmtechinnovation2026@gmail.com</a>
         <div><span>⌖</span>Burgersfort, Limpopo</div>
       </div>
