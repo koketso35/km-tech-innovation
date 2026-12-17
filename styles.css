@@ -1463,3 +1463,11 @@ body #services .svc-rail-btn.is-active:after{transform:scaleX(1)}
 }
 .contact-form input,.contact-form select,.contact-form textarea{border-color:transparent!important}
 @media(min-width:721px){#services .svc-mosaic>.svc-tile.sv-card{grid-column:auto!important}}
+
+
+/* Read more: neat solid pill */
+.about-readmore,body .about-readmore{display:inline-flex;align-items:center;justify-content:center;margin-top:6px;padding:11px 26px!important;border-radius:999px!important;border:0!important;background:#1d252d!important;color:#fff!important;font:700 14px var(--display)!important;letter-spacing:.3px;text-decoration:none!important;cursor:pointer;box-shadow:0 8px 20px rgba(20,25,30,.18);transition:transform .15s,box-shadow .15s,background .2s}
+.about-readmore:active{transform:scale(.96);box-shadow:0 3px 10px rgba(20,25,30,.18)}
+.about-readmore[aria-expanded="true"]{background:#fff!important;color:#1d252d!important}
+.about-readmore span{display:none}
+.page-loader.is-done{pointer-events:none}
