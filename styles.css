@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap');
 :root{--bg:#08090b;--panel:#101216;--panel2:#14171c;--orange:#ff6b18;--orange2:#ff8a3d;--white:#f5f5f3;--muted:#9b9da5;--line:rgba(255,255,255,.1);--font:'DM Sans',sans-serif;--display:'Space Grotesk',sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--font);overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.noise{pointer-events:none;position:fixed;inset:0;z-index:10;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E")}.scroll-progress{position:fixed;z-index:30;top:0;left:0;width:0;height:2px;background:var(--orange);box-shadow:0 0 12px var(--orange)}
 .site-header{height:88px;position:fixed;z-index:20;top:0;left:0;width:100%;padding:0 7.2%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid transparent;transition:.35s;background:linear-gradient(180deg,rgba(8,9,11,.88),transparent)}.site-header.scrolled{height:72px;background:rgba(8,9,11,.88);backdrop-filter:blur(18px);border-color:var(--line)}
@@ -1269,3 +1269,197 @@ main>section.fx:after,#about.fx:after{display:none!important}
   body .site-header .menu-toggle span{background:#1d252d!important}
   body .site-header .menu-toggle.open span{background:#fff!important}
 }
+
+
+/* =====================================================================
+   ROUND 7: grey Services (all screens), light About/Hero/header on desktop,
+   grey Work + Approach on mobile, small mobile footer
+   ===================================================================== */
+/* ---- Services: light grey, soft cards with a category accent instead of hard borders ---- */
+#services.services,#services.services.fx{background:#e9ecef!important;background-image:none!important}
+#services .svc-ambient{display:none}
+#services .eyebrow{color:#56606b!important}
+#services .eyebrow-line{background:#8a949f!important}
+#services .section-heading h2{color:#1d252d!important}
+#services .section-heading .gradient-text{background-image:linear-gradient(105deg,#343c46,#8a949f)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent}
+#services .section-intro{color:#56606b!important}
+body #services .svc-rail-btn{background:rgba(25,30,36,.07)!important;color:#29323c!important;border:1px solid rgba(25,30,36,.12)!important;box-shadow:none!important}
+body #services .svc-rail-btn.is-active{background:#1d252d!important;color:#fff!important;border-color:#1d252d!important}
+#services .svc-arrows button{border-color:rgba(25,30,36,.3)!important;color:#1d252d!important}
+#services .svc-tile{--acc:#38bdf8}
+#services .svc-tile[data-cat="networking"]{--acc:#a78bfa}
+#services .svc-tile[data-cat="digital"]{--acc:#f59e0b}
+#services .svc-tile[data-cat="support"]{--acc:#34d399}
+#services .svc-mosaic>.svc-tile{background:#fff!important;border:0!important;border-top:4px solid var(--acc)!important;border-radius:16px!important;box-shadow:0 12px 32px rgba(20,25,30,.09)!important;overflow:hidden}
+#services .svc-content{background:#fff!important}
+#services .svc-tile h3{color:#1d252d!important}
+#services .svc-content p{color:#56606b!important}
+#services .svc-chip{color:#075985!important;background:rgba(14,165,233,.12)!important;border-color:rgba(14,165,233,.25)!important}
+#services .svc-points li{color:#3b4651!important}
+#services .svc-mosaic>.svc-accent{background:linear-gradient(145deg,#1d252d,#2c3640)!important}
+#services .svc-accent h3{color:#fff!important}#services .svc-accent p{color:#c5ccd3!important}
+#services .svc-accent .svc-chip{color:#fcd9a8!important;background:rgba(245,158,11,.18)!important;border-color:rgba(245,158,11,.35)!important}
+
+/* ---- Desktop: light header, hero, About ---- */
+@media(min-width:721px){
+  body .site-header,body .site-header.scrolled{background:rgba(233,236,239,.94)!important;border-bottom:0!important;box-shadow:none!important}
+  .site-header .brand-name,.site-header .brand-name b{color:#1d252d!important}
+  .site-header .brand-name small{color:#56606b!important}
+  body .site-header .nav-link{color:#29323c!important}
+  body .site-header .nav-link.active{color:#075985!important}
+  body .site-header .nav-cta{color:#1d252d!important;border-color:rgba(25,30,36,.4)!important}
+
+  .hero,#home.hero{background:#e9ecef!important;color:#1d252d}
+  .hero-photo-shade{background:linear-gradient(90deg,rgba(233,236,239,.94) 0%,rgba(233,236,239,.8) 40%,rgba(233,236,239,.4) 80%,rgba(233,236,239,.32) 100%)!important}
+  .hero-grid{display:none}
+  .hero h1,.hero .hero-title{color:#1d252d!important}
+  .hero .title-outline{-webkit-text-stroke:1.5px #1d252d!important;color:transparent!important}
+  .hero .gradient-text{background-image:linear-gradient(100deg,#343c46,#8a949f)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent}
+  .hero .eyebrow,.hero .hero-kicker,.hero .hero-kicker span,.hero .hero-meta,.hero .scroll-cue{color:#3b4651!important}
+  .hero .button-ghost{color:#1d252d!important;border-color:rgba(25,30,36,.55)!important;background:rgba(255,255,255,.4)!important}
+
+  body #about.about,body #about.about.fx{background:#e9ecef!important;background-image:none!important;color:#1d252d}
+  body #about.about:before{display:none!important}
+  body #about .about-prose h2{color:#1d252d!important}
+  body #about .about-prose h3{color:var(--c)!important}
+  .about-prose .about-row h3:before{background:var(--c)!important}
+  body #about .about-prose p{color:#2f3943!important;font-weight:400}
+}
+
+/* ---- Mobile: Our work + Our approach in the same grey ---- */
+@media(max-width:720px){
+  #work,#gallery,#work.fx,#gallery.fx{background:#e9ecef!important;background-image:none!important;color:#1d252d}
+  #work:before,#gallery:before,#work:after,#gallery:after{display:none!important}
+  #work .section-heading h2,#gallery .section-heading h2{color:#1d252d!important}
+  #work .gradient-text,#gallery .gradient-text{background-image:linear-gradient(105deg,#343c46,#8a949f)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent}
+  #work .view-back,#gallery .view-back{border-color:rgba(25,30,36,.3);color:#1d252d}
+  #work .process-list{border:0!important}
+  #work .process-item{background:#fff!important;border:0!important;border-radius:12px;box-shadow:0 6px 18px rgba(20,25,30,.07)}
+  #work .process-item h3{color:#1d252d!important}
+  #work .process-item p{color:#56606b!important}
+
+  /* ---- Mobile footer: small ---- */
+  .footer{padding:10px 14px 40px!important}
+  .footer-top{margin:0 0 8px!important}
+  .footer-top .brand-mark,.footer-top .brand-mark-logo{width:30px!important;height:30px!important}
+  .footer-top .brand-name{font-size:9px!important}
+  .footer-top .back-top{padding:5px 10px;font-size:8px}
+  .mf-contact{gap:5px}
+  .mf-contact a,.mf-contact div{font-size:11.5px;gap:8px}
+  .mf-contact span{width:20px;height:20px;font-size:10px}
+  .footer-bottom{margin-top:8px!important;padding-top:8px!important;font-size:9px!important}
+  .footer-bottom span+span{display:none}
+}
+@media(min-width:721px){body .site-header .nav-cta span{color:#1d252d!important}}
+
+@media(max-width:720px){
+  #work .section-heading h2,#gallery .section-heading h2,#work .process-item h3{-webkit-text-fill-color:#1d252d!important}
+  #work .gradient-text,#gallery .gradient-text{-webkit-text-fill-color:transparent!important}
+  #work .process-item p{-webkit-text-fill-color:#56606b!important}
+  #gallery .work-shot figcaption,#gallery .work-shot figcaption b{color:#fff!important;-webkit-text-fill-color:#fff!important}
+  body{min-height:100dvh;display:flex;flex-direction:column}
+  body>main{flex:1 0 auto}
+  .footer{margin-top:auto}
+}
+@media(max-width:720px){html,body{background:#e9ecef!important}}
+
+
+/* =====================================================================
+   FONT: Calibri everywhere (Carlito is the free look-alike for devices without Calibri)
+   ===================================================================== */
+:root{--font:Calibri,Carlito,'Segoe UI',Arial,sans-serif;--display:Calibri,Carlito,'Segoe UI',Arial,sans-serif}
+body,button,input,select,textarea{font-family:Calibri,Carlito,'Segoe UI',Arial,sans-serif}
+
+/* =====================================================================
+   SERVICES: full-image cards + details popup
+   ===================================================================== */
+#services .svc-mosaic>.svc-tile.sv-card{
+  position:relative;display:block!important;padding:0!important;min-height:0!important;
+  flex:0 0 min(290px,74%)!important;height:400px;cursor:pointer;background:#1d252d!important;
+  border:0!important;border-top:4px solid var(--acc)!important;border-radius:16px!important;overflow:hidden;
+  box-shadow:0 12px 32px rgba(20,25,30,.14)!important;transition:transform .3s,box-shadow .3s}
+#services .sv-card:hover{transform:translateY(-4px)!important;box-shadow:0 18px 40px rgba(20,25,30,.2)!important}
+#services .sv-card:focus-visible{outline:3px solid #38bdf8;outline-offset:2px}
+#services .sv-card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+#services .sv-card:hover>img{transform:scale(1.05)}
+.sv-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,18,0) 45%,rgba(8,12,18,.88) 100%)}
+.sv-text{position:absolute;left:0;right:0;bottom:0;padding:16px 16px 18px;color:#fff}
+#services .sv-text h3{color:#fff!important;font-size:20px!important;line-height:1.2;margin:8px 0 0;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+#services .sv-text .svc-chip{background:rgba(255,255,255,.18)!important;color:#fff!important;border:0!important;backdrop-filter:blur(6px)}
+.sv-info{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.9);background:rgba(10,15,21,.55);color:#fff;font:italic 700 17px Georgia,serif;cursor:pointer;backdrop-filter:blur(6px);display:grid;place-items:center;padding:0;transition:.2s}
+.sv-info:hover{background:#fff;color:#1d252d}
+
+/* popup */
+.sv-modal{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(12,17,23,.62);backdrop-filter:blur(4px);overflow-y:auto}
+.sv-modal[hidden]{display:none}
+.sv-sheet{position:relative;width:min(540px,100%);max-height:90dvh;overflow-y:auto;background:#fff;color:#1d252d;border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.4);animation:svIn .25s ease both}
+@keyframes svIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.sv-sheet-img{height:220px;background:#1d252d}
+.sv-sheet-img img{width:100%;height:100%;object-fit:cover;display:block}
+.sv-sheet-body{padding:20px 22px 24px}
+.sv-sheet .svc-chip{color:#075985!important;background:rgba(14,165,233,.12)!important;border:0!important}
+.sv-sheet h3{font-size:26px!important;line-height:1.15;margin:10px 0 10px;color:#1d252d!important;-webkit-text-fill-color:#1d252d}
+.sv-sheet p{font-size:16px;line-height:1.55;color:#3b4651;margin:0 0 12px}
+.sv-sheet ul{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px}
+.sv-sheet li{position:relative;padding-left:26px;font-size:15.5px;color:#29323c}
+.sv-sheet li:before{content:"✓";position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:#34d399;color:#0b2a1f;font-size:11px;font-weight:700;display:grid;place-items:center;line-height:1}
+.sv-close{position:absolute;top:12px;right:12px;z-index:3;width:36px;height:36px;border-radius:50%;border:0;background:rgba(10,15,21,.6);color:#fff;font-size:24px;line-height:1;cursor:pointer;padding:0}
+.sv-enquire{width:100%;justify-content:center;background:#1d252d!important;color:#fff!important}
+
+@media(max-width:720px){
+  #services .svc-mosaic>.svc-tile.sv-card{flex:0 0 62%!important;height:290px;border-radius:14px!important}
+  #services .sv-text h3{font-size:15px!important}
+  .sv-text{padding:12px 12px 14px}
+  .sv-info{width:30px;height:30px;font-size:15px;top:10px;right:10px}
+  .sv-modal{align-items:flex-end;padding:0}
+  .sv-sheet{width:100%;max-height:88dvh;border-radius:20px 20px 0 0;animation:svUp .28s ease both}
+  @keyframes svUp{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+  .sv-sheet-img{height:170px}
+  .sv-sheet h3{font-size:22px!important}
+}
+
+
+/* =====================================================================
+   ROUND 9: working filters, borderless / less boxed look
+   ===================================================================== */
+/* filter fix: hidden cards must really disappear */
+#services .svc-mosaic>.svc-tile.sv-card.is-hidden{display:none!important}
+
+/* ---- Services: plain text tabs instead of bordered pills ---- */
+#services .svc-rail{gap:22px!important}
+body #services .svc-rail-btn,body #services .svc-rail-btn.is-active{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:6px 0!important;color:#6b7580!important;font-weight:700;position:relative;letter-spacing:.2px}
+body #services .svc-rail-btn.is-active{color:#1d252d!important}
+body #services .svc-rail-btn:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#1d252d;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+body #services .svc-rail-btn.is-active:after{transform:scaleX(1)}
+#services .svc-arrows button{border:0!important;background:rgba(25,30,36,.08)!important;color:#1d252d!important}
+
+/* ---- Services: image cards, no frame, no stripe, no shadow ---- */
+#services .svc-mosaic>.svc-tile.sv-card{border:0!important;border-top:0!important;box-shadow:none!important;border-radius:14px!important}
+#services .sv-card:hover{transform:none!important;box-shadow:none!important}
+#services .sv-text .svc-chip{background:none!important;backdrop-filter:none!important;padding:0!important;font-size:10px!important;letter-spacing:2px;color:rgba(255,255,255,.82)!important}
+.sv-info{border:0!important;background:rgba(255,255,255,.22)!important;backdrop-filter:blur(8px)}
+.sv-info:hover{background:#fff!important}
+
+/* desktop: neat wrapping grid, so any filter fills the row nicely (no sideways scroll) */
+@media(min-width:721px){
+  #services .svc-arrows{display:none!important}
+  #services .svc-mosaic{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px!important;overflow:visible!important;padding:6px 0 0!important}
+  #services .svc-mosaic>.svc-tile.sv-card{flex:none!important;width:auto;height:360px}
+}
+
+/* ---- Less boxed everywhere ---- */
+.hero .button-ghost,body .hero .button-ghost{background:#1d252d!important;color:#fff!important;border:0!important}
+.about-readmore{border:0!important;background:none!important;padding:6px 0!important;text-decoration:underline;text-underline-offset:4px;color:#1d252d!important}
+.view-back,#work .view-back,#gallery .view-back,#faq .view-back{border:0!important;background:none!important;padding:6px 0!important;text-decoration:underline;text-underline-offset:4px}
+.back-top{border:0!important}
+@media(min-width:721px){body .site-header .nav-cta{background:#1d252d!important;color:#fff!important;border:0!important}body .site-header .nav-cta span{color:#fff!important}}
+@media(max-width:720px){
+  body .site-header .nav .nav-link{border-bottom:0!important;padding:14px 2px!important}
+  body .site-header .nav .nav-cta{border:0!important;background:#38bdf8!important;color:#0b1117!important}
+  body #contact .contact-form input,body #contact .contact-form select,body #contact .contact-form textarea{border:0!important}
+  .footer-top .back-top{padding:4px 0!important}
+  #work .process-item{box-shadow:none!important}
+  .mf-contact span{background:none!important}
+}
+.contact-form input,.contact-form select,.contact-form textarea{border-color:transparent!important}
+@media(min-width:721px){#services .svc-mosaic>.svc-tile.sv-card{grid-column:auto!important}}
