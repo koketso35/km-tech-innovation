@@ -980,10 +980,10 @@ main>section.fx-in .reveal{opacity:1!important;transform:none!important}
   .nav-backdrop.show{opacity:1;visibility:visible}
 
   /* ---------- sections that live behind the menu only ---------- */
-  .statement-band,.faq{display:none!important}
+  .statement-band{display:none!important}
   #gallery,#work{display:none!important}
   body[data-view="gallery"] #gallery,body[data-view="work"] #work{display:block!important;min-height:calc(100dvh - 60px);padding-top:84px!important}
-  body[data-view] main>section:not(#gallery):not(#work){display:none!important}
+  body[data-view] main>section:not(#gallery):not(#work):not(#faq){display:none!important}
   body[data-view="gallery"] #work,body[data-view="work"] #gallery{display:none!important}
   .view-back{display:inline-flex;align-items:center;gap:6px;margin:0 0 14px;padding:8px 14px;border-radius:999px;border:1px solid rgba(25,30,36,.25);background:transparent;color:inherit;font:600 12px var(--display)}
   #gallery .work-toggle{display:none}
@@ -1143,4 +1143,129 @@ main>section.fx-in .reveal{opacity:1!important;transform:none!important}
   .mf-contact a,.mf-contact div{display:flex;align-items:center;gap:10px;font-size:12.5px;color:#d5dbe1;text-decoration:none}
   .mf-contact span{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:rgba(56,189,248,.14);color:#38bdf8;flex:none}
   .footer-bottom{margin-top:12px;padding-top:10px;text-align:left}
+}
+
+
+/* =====================================================================
+   MOBILE ROUND 3: one continuous page, no borders between sections
+   ===================================================================== */
+@media(max-width:720px){
+  /* no coloured top line, no rounded/inset edges while a section opens */
+  main>section.fx:after,#about.fx:after{display:none!important}
+  main>section.fx,main>section.fx.fx-in{clip-path:none!important;border-radius:0!important;box-shadow:none!important;border:0!important;transition:none!important}
+  /* About: same plain grey as Services, no photo */
+  body #about.about,body #about.about.fx{background:#e9ecef!important;background-image:none!important}
+  body #about.about:before{display:none!important}
+  body #about .about-prose h2,body #about .about-prose h3,body #about .about-prose p{text-shadow:none!important}
+  /* seamless joins */
+  #services.services{background-image:none!important}
+  .footer{border-top:0!important}
+  .fx-curtain{clip-path:inset(0 0 0 0)}
+}
+
+
+/* =====================================================================
+   MOBILE ROUND 4: no transitions, FAQ in menu, contact info in footer
+   ===================================================================== */
+.nav-faq{display:none}
+@media(max-width:720px){
+  /* no page-start transitions or entrance effects on phones */
+  .fx-curtain,.fx-curtain:before,.fx-curtain:after{display:none!important;animation:none!important}
+  main>section.fx,main>section.fx.fx-in{clip-path:none!important;transition:none!important;filter:none!important}
+  main>section.fx-in .section-heading h2,main>section.fx-in .about-prose h2,main>section.fx-in .contact-copy h2{animation:none!important;clip-path:none!important;filter:none!important}
+  body .reveal,body .about-prose .about-row.reveal{opacity:1!important;transform:none!important;transition:none!important}
+  .about-prose .about-row h3:before{width:30px!important;transition:none!important}
+
+  /* menu order: Home, About, Services, Approach, Work, FAQ, CTA */
+  .nav-faq{display:block;order:6}.nav .nav-cta{order:7}
+
+  /* FAQ page (opened from the menu) */
+  #faq{display:none!important}
+  body[data-view="faq"] #faq{display:block!important;min-height:0;padding:84px 18px 22px!important;background:#e9ecef!important}
+  #faq .view-back{border-color:rgba(25,30,36,.3);color:#1d252d}
+  #faq .faq-heading .eyebrow{display:none}
+  #faq .faq-heading h2{font-size:24px!important;letter-spacing:-.8px!important;margin:0 0 10px!important;line-height:1.12;color:#1d252d}
+  #faq .faq-heading .gradient-text{background-image:linear-gradient(105deg,#343c46,#8a949f)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent}
+  #faq .faq-list details{padding:12px 0}
+  #faq .faq-list summary{font-size:14px!important;color:#1d252d;display:flex;justify-content:space-between;gap:10px}
+  #faq .faq-list details p{font-size:12.5px!important;line-height:1.55;color:#56606b!important;margin:8px 0 0}
+
+  /* contact page: no phone/email/address, just the form */
+  #contact .contact-details{display:none!important}
+
+  /* footer: contact info only */
+  .mf-contact{margin-top:0;padding-top:0;border-top:0}
+}
+
+
+/* =====================================================================
+   ALL SCREENS: no page-start transitions, no section borders
+   ===================================================================== */
+.fx-curtain{display:none!important}
+main>section.fx,main>section.fx.fx-in{clip-path:none!important;transition:none!important;filter:none!important;border-radius:0!important}
+main>section.fx:after,#about.fx:after{display:none!important}
+
+/* Desktop About: no photo, same dark finish as Services so the two flow together */
+@media(min-width:721px){
+  body #about.about,body #about.about.fx{background:#0b1118 linear-gradient(135deg,rgba(6,18,32,.95),rgba(8,10,14,.9) 55%,rgba(40,20,8,.88))!important;background-image:linear-gradient(135deg,rgba(6,18,32,.95),rgba(8,10,14,.9) 55%,rgba(40,20,8,.88))!important;color:#fff}
+  body #about.about:before{display:none!important}
+  body #about .about-prose h2{color:#fff!important}
+  body #about .about-prose h3{color:#fff!important}
+  .about-prose .about-row h3:before{background:linear-gradient(90deg,#38bdf8,#a78bfa)!important}
+  body #about .about-prose h2,body #about .about-prose h3,body #about .about-prose p{text-shadow:none!important}
+  body #about .about-prose p{color:rgba(255,255,255,.84)!important;font-weight:400}
+}
+
+
+/* =====================================================================
+   CONTACT: lighter, photo stays, tint matches Services
+   ===================================================================== */
+/* desktop: lighter navy veil (same tint family as Services), photo clearly visible */
+.contact:before{background:linear-gradient(100deg,rgba(14,30,48,.66) 0%,rgba(14,30,48,.48) 50%,rgba(14,30,48,.3) 100%)!important}
+.contact:after{background:linear-gradient(0deg,rgba(8,14,21,.18),transparent 45%)!important}
+.contact h2,.contact-copy>p,.contact .contact-detail{text-shadow:0 2px 16px rgba(0,0,0,.35)}
+
+/* mobile: grey like Services with the photo showing through, no borders */
+@media(max-width:720px){
+  #contact.contact{border:0!important;box-shadow:none!important;color:#1d252d}
+  #contact.contact:before{background:rgba(233,236,239,.9)!important}
+  #contact.contact:after{display:none!important}
+  #contact h2,#contact .contact-copy h2{color:#1d252d!important;text-shadow:none!important}
+  #contact .gradient-text{background-image:linear-gradient(105deg,#343c46,#8a949f)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent}
+  body #contact .contact-form label{color:#29323c!important}
+  body #contact .contact-form input,body #contact .contact-form select,body #contact .contact-form textarea{background:#fff!important;color:#1d252d!important;border:1px solid rgba(25,30,36,.16)!important;box-shadow:none}
+  #contact .contact-form input::placeholder,#contact .contact-form textarea::placeholder{color:#8a949f!important}
+  #contact .contact-form input:focus,#contact .contact-form select:focus,#contact .contact-form textarea:focus{border-color:#38bdf8!important;box-shadow:0 0 0 3px rgba(56,189,248,.2)!important}
+  #contact .contact-form .submit-button{background:#1d252d!important;color:#fff!important;border:0!important}
+  #contact .form-status,#contact .form-status a{color:#29323c!important}
+}
+
+
+/* MOBILE: Contact has no background image, plain grey like Services */
+@media(max-width:720px){
+  #contact.contact,#contact.contact.fx{background:#e9ecef!important;background-image:none!important}
+  #contact.contact:before{display:none!important}
+}
+
+
+/* MOBILE: lighter hero (photo kept, veil changed from dark to light grey) */
+@media(max-width:720px){
+  .hero,#home.hero{background:#e9ecef!important;color:#1d252d}
+  .hero-photo-wrap{opacity:.9!important}
+  .hero-photo-shade{background:linear-gradient(180deg,rgba(233,236,239,.8) 0%,rgba(233,236,239,.62) 55%,rgba(233,236,239,.35) 100%)!important}
+  .hero-grid{display:none}
+  .hero h1,.hero .hero-title{color:#1d252d!important}
+  .hero .title-outline{-webkit-text-stroke:1px #1d252d!important;color:transparent!important}
+  .hero .gradient-text{background-image:linear-gradient(100deg,#343c46,#8a949f)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent}
+  .hero .eyebrow,.hero .hero-kicker,.hero .hero-kicker span{color:#3b4651!important}
+  .hero .button-ghost{color:#1d252d!important;border-color:rgba(25,30,36,.55)!important;background:rgba(255,255,255,.4)!important}
+}
+
+/* MOBILE: light header to match the lighter pages */
+@media(max-width:720px){
+  body .site-header,body .site-header.scrolled{background:rgba(233,236,239,.94)!important;border-bottom:1px solid rgba(25,30,36,.1)!important;box-shadow:none!important}
+  .site-header .brand-name,.site-header .brand-name b{color:#1d252d!important}
+  .site-header .brand-name small{color:#56606b!important}
+  body .site-header .menu-toggle span{background:#1d252d!important}
+  body .site-header .menu-toggle.open span{background:#fff!important}
 }
