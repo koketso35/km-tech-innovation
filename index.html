@@ -8,7 +8,7 @@
   <title>KM Tech Innovation | We Innovate. We Build. We Transform.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -81,7 +81,7 @@
 
       <div class="section-heading reveal">
         <div class="eyebrow"><span class="eyebrow-line"></span> WHAT WE DO / 02</div>
-        <h2>Eight ways we<br><span class="gradient-text">power your world.</span></h2>
+        <h2>Technology that<br><span class="gradient-text">powers your world.</span></h2>
         <p class="section-intro">Security. Connectivity. Software. Support. Practical technology built for homes and businesses in Burgersfort and beyond.</p>
       </div>
 
@@ -95,119 +95,61 @@
 
       <div class="svc-arrows"><button type="button" data-dir="-1" aria-label="Previous services">←</button><button type="button" data-dir="1" aria-label="Next services">→</button></div>
       <div class="svc-mosaic">
-        <!-- HERO: CCTV -->
-        <article class="svc-tile svc-hero" data-cat="security">
-          <div class="svc-media">
-            <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1400&q=85" alt="CCTV surveillance systems" loading="lazy">
-            <div class="svc-media-shade"></div>
-            <span class="svc-num">01</span>
-            <span class="svc-live"><i></i> ACTIVE PROTECTION</span>
-          </div>
-          <div class="svc-content">
-            <span class="svc-chip">Security systems</span>
-            <h3>CCTV Installation<br>&amp; Surveillance</h3>
-            <p>Crystal-clear monitoring for homes and businesses — coverage that works when it matters.</p>
-            <ul class="svc-points">
-              <li>Indoor &amp; outdoor cameras</li>
-              <li>Remote viewing</li>
-              <li>Night vision setups</li>
-            </ul>
-          </div>
+        <article class="svc-tile sv-card" data-cat="security" tabindex="0" role="button" aria-label="CCTV Installation & Surveillance: open details">
+          <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=900&q=85" alt="CCTV surveillance systems" loading="lazy" onerror="this.onerror=null;this.src='photos/services/fallback-security.svg'">
+          <span class="sv-shade"></span>
+          <button type="button" class="sv-info" aria-label="More about CCTV Installation & Surveillance">i</button>
+          <div class="sv-text"><span class="svc-chip">Security systems</span><h3>CCTV Installation &amp; Surveillance</h3></div>
+          <template class="sv-detail"><p>We design and install camera systems that give you clear coverage of the places that matter, for homes, shops, offices and sites.</p><ul><li>Indoor and outdoor cameras</li><li>Remote viewing on your phone</li><li>Night vision setups</li><li>Recording and storage set up</li><li>Maintenance, repairs and upgrades</li></ul></template>
         </article>
-
-        <!-- ACCESS -->
-        <article class="svc-tile svc-tall" data-cat="security">
-          <div class="svc-media">
-            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=85" alt="Access control and biometrics" loading="lazy">
-            <div class="svc-media-shade"></div>
-            <span class="svc-num">02</span>
-          </div>
-          <div class="svc-content">
-            <span class="svc-chip">Entry &amp; alarms</span>
-            <h3>Access Control, Biometrics &amp; Alarms</h3>
-            <p>Who gets in — and who doesn’t. Biometric locks, keypads and alarm systems tailored to your space.</p>
-          </div>
+        <article class="svc-tile sv-card" data-cat="security" tabindex="0" role="button" aria-label="Access Control, Biometrics & Alarms: open details">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=85" alt="Access control and biometrics" loading="lazy" onerror="this.onerror=null;this.src='photos/services/fallback-security.svg'">
+          <span class="sv-shade"></span>
+          <button type="button" class="sv-info" aria-label="More about Access Control, Biometrics & Alarms">i</button>
+          <div class="sv-text"><span class="svc-chip">Entry &amp; alarms</span><h3>Access Control, Biometrics &amp; Alarms</h3></div>
+          <template class="sv-detail"><p>Decide who gets in and who doesn’t. We fit biometric locks, keypads and alarm systems tailored to your space.</p><ul><li>Fingerprint, keypad and card entry</li><li>Alarm systems for homes and businesses</li><li>Tailored to your space and budget</li><li>Installation, testing and support</li></ul></template>
         </article>
-
-        <!-- NETWORKING -->
-        <article class="svc-tile" data-cat="networking">
-          <div class="svc-media">
-            <img src="https://images.unsplash.com/photo-1544197150-b99a580b7e33?auto=format&fit=crop&w=900&q=85" alt="Networking and Wi-Fi setup" loading="lazy">
-            <div class="svc-media-shade"></div>
-            <span class="svc-num">03</span>
-          </div>
-          <div class="svc-content">
-            <span class="svc-chip">Networks &amp; labs</span>
-            <h3>Wi-Fi, Networking &amp; IT Lab Setups</h3>
-            <p>Stable wireless, structured cabling and full IT lab environments for work or learning.</p>
-          </div>
+        <article class="svc-tile sv-card" data-cat="networking" tabindex="0" role="button" aria-label="Wi-Fi, Networking & IT Lab Setups: open details">
+          <img src="https://images.unsplash.com/photo-1544197150-b99a580b7e33?auto=format&fit=crop&w=900&q=85" alt="Networking and Wi-Fi setup" loading="lazy" onerror="this.onerror=null;this.src='photos/services/fallback-networking.svg'">
+          <span class="sv-shade"></span>
+          <button type="button" class="sv-info" aria-label="More about Wi-Fi, Networking & IT Lab Setups">i</button>
+          <div class="sv-text"><span class="svc-chip">Networks &amp; labs</span><h3>Wi-Fi, Networking &amp; IT Lab Setups</h3></div>
+          <template class="sv-detail"><p>Stable wireless, structured cabling and full IT lab environments for work or learning.</p><ul><li>Wi-Fi that reaches where you work</li><li>Structured cabling and fibre links</li><li>Routers, switches and access points</li><li>Complete IT lab setups</li></ul></template>
         </article>
-
-        <!-- DEVELOPMENT - accent tile -->
-        <article class="svc-tile svc-accent" data-cat="digital">
-          <span class="svc-num">04</span>
-          <span class="svc-chip">Software &amp; web</span>
-          <h3>Web, System &amp; App Development</h3>
-          <p>Sites, systems and apps shaped around how you actually work and grow.</p>
-          <div class="svc-accent-art" aria-hidden="true">
-            <span></span><span></span><span></span>
-          </div>
+        <article class="svc-tile sv-card" data-cat="digital" tabindex="0" role="button" aria-label="Web, System & App Development: open details">
+          <img src="photos/services/web-development.svg" alt="Web, system and app development" loading="lazy" onerror="this.onerror=null;this.src='photos/services/fallback-digital.svg'">
+          <span class="sv-shade"></span>
+          <button type="button" class="sv-info" aria-label="More about Web, System & App Development">i</button>
+          <div class="sv-text"><span class="svc-chip">Software &amp; web</span><h3>Web, System &amp; App Development</h3></div>
+          <template class="sv-detail"><p>Sites, systems and apps shaped around how you actually work and grow.</p><ul><li>Business websites</li><li>Custom systems for your daily work</li><li>Web and mobile apps</li><li>Built around your goals, then supported</li></ul></template>
         </article>
-
-        <!-- DESIGN -->
-        <article class="svc-tile" data-cat="digital">
-          <div class="svc-media">
-            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&q=85" alt="Graphic design work" loading="lazy">
-            <div class="svc-media-shade"></div>
-            <span class="svc-num">05</span>
-          </div>
-          <div class="svc-content">
-            <span class="svc-chip">Brand &amp; updates</span>
-            <h3>Graphic Design &amp; Software Updates</h3>
-            <p>Visual identity plus the updates that keep your software current and clean.</p>
-          </div>
+        <article class="svc-tile sv-card" data-cat="digital" tabindex="0" role="button" aria-label="Graphic Design & Software Updates: open details">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&q=85" alt="Graphic design work" loading="lazy" onerror="this.onerror=null;this.src='photos/services/fallback-digital.svg'">
+          <span class="sv-shade"></span>
+          <button type="button" class="sv-info" aria-label="More about Graphic Design & Software Updates">i</button>
+          <div class="sv-text"><span class="svc-chip">Brand &amp; updates</span><h3>Graphic Design &amp; Software Updates</h3></div>
+          <template class="sv-detail"><p>Visual identity plus the updates that keep your software current and clean.</p><ul><li>Logos and brand identity</li><li>Posters, flyers and social graphics</li><li>Software updates and clean-ups</li><li>Keeping your programs current</li></ul></template>
         </article>
-
-        <!-- REPAIR -->
-        <article class="svc-tile" data-cat="support">
-          <div class="svc-media">
-            <img src="https://images.unsplash.com/photo-1588508065123-66d6545f6c2b?auto=format&fit=crop&w=900&q=85" alt="Computer repair diagnostics" loading="lazy">
-            <div class="svc-media-shade"></div>
-            <span class="svc-num">06</span>
-          </div>
-          <div class="svc-content">
-            <span class="svc-chip">Hardware care</span>
-            <h3>Computer Repair &amp; Diagnostics</h3>
-            <p>Fast fault-finding and repair so laptops and desktops stay in the fight.</p>
-          </div>
+        <article class="svc-tile sv-card" data-cat="support" tabindex="0" role="button" aria-label="Computer Repair & Diagnostics: open details">
+          <img src="https://images.unsplash.com/photo-1588508065123-66d6545f6c2b?auto=format&fit=crop&w=900&q=85" alt="Computer repair diagnostics" loading="lazy" onerror="this.onerror=null;this.src='photos/services/fallback-support.svg'">
+          <span class="sv-shade"></span>
+          <button type="button" class="sv-info" aria-label="More about Computer Repair & Diagnostics">i</button>
+          <div class="sv-text"><span class="svc-chip">Hardware care</span><h3>Computer Repair &amp; Diagnostics</h3></div>
+          <template class="sv-detail"><p>Fast fault-finding and repair so laptops and desktops stay in the fight.</p><ul><li>Fault-finding for laptops and desktops</li><li>Hardware repair and part replacement</li><li>Software and virus problems</li><li>Upgrades for better performance</li></ul></template>
         </article>
-
-        <!-- CLOUD / CYBER - wide -->
-        <article class="svc-tile svc-wide" data-cat="security">
-          <div class="svc-media">
-            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85" alt="Cybersecurity and cloud backup" loading="lazy">
-            <div class="svc-media-shade"></div>
-            <span class="svc-num">07</span>
-          </div>
-          <div class="svc-content">
-            <span class="svc-chip">Data &amp; security</span>
-            <h3>Cloud Backup, Recovery &amp; Cybersecurity</h3>
-            <p>Backups you can trust, recovery when you need it, and practical protection against threats.</p>
-          </div>
+        <article class="svc-tile sv-card" data-cat="security" tabindex="0" role="button" aria-label="Cloud Backup, Recovery & Cybersecurity: open details">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=85" alt="Cybersecurity and cloud backup" loading="lazy" onerror="this.onerror=null;this.src='photos/services/fallback-security.svg'">
+          <span class="sv-shade"></span>
+          <button type="button" class="sv-info" aria-label="More about Cloud Backup, Recovery & Cybersecurity">i</button>
+          <div class="sv-text"><span class="svc-chip">Data &amp; security</span><h3>Cloud Backup, Recovery &amp; Cybersecurity</h3></div>
+          <template class="sv-detail"><p>Backups you can trust, recovery when you need it, and practical protection against threats.</p><ul><li>Automatic cloud backups</li><li>Data recovery</li><li>Protection against viruses and threats</li><li>Practical security advice</li></ul></template>
         </article>
-
-        <!-- SUPPORT -->
-        <article class="svc-tile svc-support" data-cat="support">
-          <div class="svc-media">
-            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="IT support and helpdesk" loading="lazy">
-            <div class="svc-media-shade"></div>
-            <span class="svc-num">08</span>
-          </div>
-          <div class="svc-content">
-            <span class="svc-chip">Ongoing help</span>
-            <h3>IT Support, Helpdesk &amp; Hardware Supply</h3>
-            <p>Helpdesk, supply and support that keeps homes, offices and teams moving.</p>
-          </div>
+        <article class="svc-tile sv-card" data-cat="support" tabindex="0" role="button" aria-label="IT Support, Helpdesk & Hardware Supply: open details">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="IT support and helpdesk" loading="lazy" onerror="this.onerror=null;this.src='photos/services/fallback-support.svg'">
+          <span class="sv-shade"></span>
+          <button type="button" class="sv-info" aria-label="More about IT Support, Helpdesk & Hardware Supply">i</button>
+          <div class="sv-text"><span class="svc-chip">Ongoing help</span><h3>IT Support, Helpdesk &amp; Hardware Supply</h3></div>
+          <template class="sv-detail"><p>Helpdesk, supply and support that keeps homes, offices and teams moving.</p><ul><li>Helpdesk support</li><li>On-site visits</li><li>Supply of computers and accessories</li><li>Support for homes, offices and teams</li></ul></template>
         </article>
       </div>
     </section>
@@ -305,6 +247,18 @@
       </div>
     </section>
   </main>
+  <div class="sv-modal" id="svModal" hidden data-lenis-prevent>
+    <div class="sv-sheet" role="dialog" aria-modal="true" aria-labelledby="svTitle">
+      <button type="button" class="sv-close" id="svClose" aria-label="Close details">×</button>
+      <div class="sv-sheet-img"><img id="svImg" src="" alt=""></div>
+      <div class="sv-sheet-body">
+        <span class="svc-chip" id="svChip"></span>
+        <h3 id="svTitle"></h3>
+        <div id="svDetail"></div>
+        <button type="button" class="button button-primary sv-enquire" id="svEnquire">Enquire about this service <span>↗</span></button>
+      </div>
+    </div>
+  </div>
   <a class="wa-float" href="https://wa.me/27646646912?text=Hi%20KM%20Tech%20Innovation%2C%20I%27d%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">WhatsApp us</a>
 
   <footer class="footer">
